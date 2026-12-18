@@ -1,0 +1,39 @@
+# ===== Build output =====
+target/
+build/
+out/
+
+# ===== IDE =====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+/workspace.xml
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs / temp / backup =====
+*.log
+*.bak
+*.tmp
+
+# ===== Node / frontend =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===== Packaged artifacts =====
+*.jar
+*.war
+*.ear
+
+# ===== Runtime uploads (user-generated) =====
+# 保留 static/upload 中的初始化素材，忽略运行期临时文件
+# （本项目当前 upload 目录内为系统演示图片，随仓库保留）
